@@ -1,0 +1,67 @@
+############################################
+# ================= .NET ================= #
+############################################
+
+# Build results
+**/bin/
+**/obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / VS Code
+.vs/
+.vscode/
+
+# Logs
+*.log
+
+# Entity Framework
+**/Migrations/*.Designer.cs
+**/Migrations/*.resx
+
+############################################
+# ================= Node ================= #
+############################################
+
+# Dependencies
+frontend/**/node_modules/
+
+# Production build
+frontend/**/dist/
+frontend/**/build/
+
+# Vite cache
+frontend/**/.vite/
+
+############################################
+# ================= Env ================= #
+############################################
+
+.env
+.env.*
+!.env.example
+
+############################################
+# ================= OS ================= #
+############################################
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Mac
+.DS_Store
+
+############################################
+# ========== Package Lock Files ========= #
+############################################
+
+# İstersen lock file'ı tutabilirsin.
+# Eğer ekip çalışması varsa SILME.
+# frontend/package-lock.json
+# frontend/yarn.lock
